@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20% Off Every Clean — Home Shop Event | Spotless House Cleaning</title>
+<meta name="description" content="Thanks for stopping by our table. Get 20% off every clean with Spotless House Cleaning — family-owned, insured, same crew every visit. Book in minutes.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://spotlesshousecleaningaz.com/homeshop">
+
+<meta name="theme-color" content="#2D294E">
+<link rel="icon" type="image/png" href="/images/dash-mascot.png">
+<link rel="apple-touch-icon" href="/images/dash-mascot.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="20% Off Every Clean | Spotless House Cleaning">
+<meta property="og:description" content="Thanks for stopping by. 20% off every clean — applied automatically when you book here.">
+<meta property="og:url" content="https://spotlesshousecleaningaz.com/homeshop">
+<meta property="og:image" content="https://spotlesshousecleaningaz.com/images/kitchen-wide-island-after.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="20% Off Every Clean | Spotless House Cleaning">
+<meta name="twitter:description" content="Thanks for stopping by. 20% off every clean — applied automatically when you book here.">
+<meta name="twitter:image" content="https://spotlesshousecleaningaz.com/images/kitchen-wide-island-after.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/css/style.css?v=20261101">
+
+<!-- Landing-page-only styles -->
+<style>
+  /* Slim header */
+  .lp-header .header-inner { justify-content: space-between; }
+  .lp-call-btn {
+    display: inline-flex; align-items: center; gap: .4em;
+    font-family: var(--font-display); font-weight: 700; font-size: .95rem;
+    color: var(--color-indigo); text-decoration: none;
+    padding: .6rem 1rem; border: 1.5px solid var(--color-rule); border-radius: var(--radius-pill);
+    white-space: nowrap;
+  }
+  .lp-call-btn:hover { border-color: var(--color-lavender); color: var(--color-lavender); }
+
+  /* Hero */
+  .lp-hero { background: var(--color-cream-warm); }
+  .lp-badge {
+    display: inline-block; background: var(--color-indigo); color: #fff;
+    font-family: var(--font-display); font-weight: 800; letter-spacing: .01em;
+    padding: .35rem .8rem; border-radius: var(--radius-pill); font-size: .9rem;
+    margin-bottom: var(--space-3);
+  }
+
+  /* Event callout band */
+  .lp-referral-band {
+    background: var(--color-lavender-pale);
+    border-top: 1px solid var(--color-lavender-soft);
+    border-bottom: 1px solid var(--color-lavender-soft);
+    padding: var(--space-4) 0;
+  }
+  .lp-referral-band .container {
+    display: flex; align-items: center; gap: var(--space-4);
+  }
+  .lp-referral-icon {
+    flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%;
+    background: var(--color-indigo); display: flex; align-items: center; justify-content: center;
+  }
+  .lp-referral-icon svg { display: block; }
+  .lp-referral-text { flex: 1; }
+  .lp-referral-text strong { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: var(--color-indigo); margin-bottom: .2rem; }
+  .lp-referral-text span { font-size: .925rem; color: var(--color-indigo-soft); }
+  @media (max-width: 520px) {
+    .lp-referral-band .container { flex-direction: column; text-align: center; }
+  }
+
+  /* Booking embed */
+  .booking-frame {
+    width: 100%; min-height: 1000px; border: 0; background: var(--color-white);
+    border-radius: var(--radius); box-shadow: 0 8px 30px -16px rgba(45, 41, 78, 0.15);
+  }
+  @media (max-width: 720px) { .booking-frame { min-height: 1400px; } }
+
+
+
+  /* Exit-intent modal (desktop) */
+  .lp-exit-overlay {
+    position: fixed; inset: 0; z-index: 300; display: none;
+    align-items: center; justify-content: center; padding: var(--space-4);
+    background: rgba(26, 26, 26, .55); backdrop-filter: blur(3px);
+    opacity: 0; transition: opacity 180ms ease;
+  }
+  .lp-exit-overlay.is-open { display: flex; opacity: 1; }
+  .lp-exit-modal {
+    position: relative; width: 100%; max-width: 460px; text-align: center;
+    background: var(--color-cream); border-radius: calc(var(--radius) * 2);
+    padding: var(--space-6) var(--space-5) var(--space-5);
+    box-shadow: 0 30px 80px -20px rgba(45, 41, 78, .45);
+    transform: translateY(10px) scale(.98); transition: transform 200ms ease;
+  }
+  .lp-exit-overlay.is-open .lp-exit-modal { transform: none; }
+  .lp-exit-modal img { width: 64px; height: 64px; margin: 0 auto var(--space-3); display: block; }
+  .lp-exit-modal .lp-badge { margin-bottom: var(--space-3); }
+  .lp-exit-modal h2 { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.15; margin: 0 0 var(--space-3); color: var(--color-indigo); }
+  .lp-exit-modal p { color: var(--color-indigo-soft); margin: 0 auto var(--space-4); max-width: 36ch; }
+  .lp-exit-modal .btn { width: 100%; }
+  .lp-exit-dismiss {
+    display: inline-block; margin-top: var(--space-3); background: none; border: 0;
+    font: inherit; color: var(--color-indigo-soft); text-decoration: underline; cursor: pointer;
+  }
+  .lp-exit-close {
+    position: absolute; top: .6rem; right: .6rem; width: 2rem; height: 2rem;
+    border: 0; background: none; font-size: 1.5rem; line-height: 1; color: var(--color-indigo-soft);
+    cursor: pointer; border-radius: 50%;
+  }
+  .lp-exit-close:hover { background: var(--color-lavender-pale); color: var(--color-indigo); }
+</style>
+
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1NSKQJZ5V5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1NSKQJZ5V5');
+</script>
+
+</head>
+
+<body>
+<a href="#book" class="skip-link">Skip to booking</a>
+
+<header class="site-header lp-header">
+  <div class="header-inner">
+    <span class="brand-mark" aria-label="Spotless House Cleaning">
+      <img src="/images/wordmark-transparent.png" alt="Spotless House Cleaning">
+    </span>
+    <a href="tel:+16233214966" class="lp-call-btn" aria-label="Call Spotless House Cleaning">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      (623) 321-4966
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero lp-hero">
+    <div class="hero-inner">
+      <span class="lp-badge">CODE HOMESHOP · 20% OFF</span>
+      <p class="hero-eyebrow has-dot">Home Shop Event · West Valley</p>
+      <h1>Thanks for stopping by. Every clean is 20% off.</h1>
+      <p class="hero-lede">We're a family-owned cleaning company in Surprise. Book through this page and your 20% discount is applied automatically. You'll see the price before you commit to anything.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn btn-primary">Get my price</a>
+        <a href="tel:+16233214966" class="btn btn-secondary">Call (623) 321-4966</a>
+      </div>
+      <p class="hero-meta">
+        <span>Insured &amp; bonded</span>
+        <span>Family-owned</span>
+        <span>Same crew every visit</span>
+      </p>
+    </div>
+    <img src="/images/dash-seal.png" alt="" class="hero-seal" aria-hidden="true">
+  </section>
+
+  <!-- EVENT BAND -->
+  <div class="lp-referral-band">
+    <div class="container">
+      <div class="lp-referral-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <div class="lp-referral-text">
+        <strong>Your code is already in: HOMESHOP</strong>
+        <span>Booking from this page applies 20% off automatically. If you book another way, enter HOMESHOP at checkout.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST STRIP -->
+  <section class="trust-strip" aria-label="Trust signals">
+    <div class="trust-strip-inner">
+      <div class="trust-item">20% off every clean</div>
+      <div class="trust-item">Flat, upfront pricing</div>
+      <div class="trust-item">Supplies included</div>
+      <div class="trust-item">Open 7 days, 8 AM – 6 PM</div>
+    </div>
+  </section>
+
+  <!-- BOOKING WIDGET -->
+  <section class="section" id="book" style="background:var(--color-cream-warm); padding-top:var(--space-6)">
+    <div class="container">
+      <p class="section-eyebrow has-dot">Your 20% discount is applied</p>
+      <h2 class="section-heading" style="margin-bottom:var(--space-2)">Get your price and book.</h2>
+      <p style="color:var(--color-indigo-soft); margin-bottom:var(--space-5)">Pick your home size and the clean you want. The discount is already in, so the total you see is the total you pay.</p>
+    </div>
+    <div class="booking-wrapper">
+      <iframe
+        class="booking-frame"
+        src="https://spotlesshousecleaningaz.bookingkoala.com/booknow/home_cleaning?embed=true&bar=false&banner=false&coupon=HOMESHOP"
+        title="Book with 20% off"
+        scrolling="no"
+        loading="lazy"></iframe>
+      <script src="https://spotlesshousecleaningaz.bookingkoala.com/resources/embed.js" defer></script>
+      <noscript>
+        <p style="margin-top:var(--space-4); padding:var(--space-4); background:var(--color-white); border-radius:var(--radius);">
+          The booking tool requires JavaScript. To book, please <a href="tel:+16233214966">call (623) 321-4966</a> or <a href="mailto:support@spotlesshousecleaningaz.com">email us</a> and mention code HOMESHOP.
+        </p>
+      </noscript>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <p class="section-eyebrow has-dot">Quick answers</p>
+      <h2 class="section-heading">Before you book</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How does the 20% discount work?</summary>
+          <p>It takes 20% off every clean, one-time or recurring, for as long as you're with us. It doesn't stack with our recurring-plan discounts, so you get 20% off whichever plan you pick. Booking from this page adds code HOMESHOP for you. If you call or book another way, just mention or enter HOMESHOP.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What kinds of cleaning do you do?</summary>
+          <p>Standard and deep cleans, move-in and move-out cleans, and recurring service weekly, every other week, or monthly. Recurring clients get the same crew every visit.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need to be home?</summary>
+          <p>No. Plenty of clients leave a key or a door code. Tell us when you book and we'll plan around it.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you bring supplies?</summary>
+          <p>Yes. We bring everything. If you'd rather we use your products, leave a note when you book.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where do you clean?</summary>
+          <p>Surprise, Peoria, Goodyear and the rest of the West Valley, plus parts of the East Valley. Not sure if you're covered? Call <a href="tel:+16233214966">(623) 321-4966</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="final-cta-mark">
+      <img src="/images/dash-seal.png" alt="" aria-hidden="true">
+    </div>
+    <h2>Your home, your crew, your standard.</h2>
+    <p>Your 20% off is ready. Booking takes about two minutes.</p>
+    <div class="final-cta-actions">
+      <a href="#book" class="btn btn-primary">Get my price</a>
+      <a href="tel:+16233214966" class="btn btn-secondary">Call (623) 321-4966</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-nap">
+      <div class="footer-nap-block">
+        <h4>Visit or Call</h4>
+        <span class="footer-nap-phone"><a href="tel:+16233214966">(623) 321-4966</a></span>
+        <address>
+          25389 N 172nd Ln<br>
+          Surprise, AZ 85387<br>
+          <a href="mailto:support@spotlesshousecleaningaz.com">support@spotlesshousecleaningaz.com</a>
+        </address>
+        <div class="footer-social">
+          <a href="https://maps.app.goo.gl/u3m6MynjZQzSSvsY6" target="_blank" rel="noopener" aria-label="View on Google Maps">
+            <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C7.589 2 4 5.589 4 9.995 3.971 16.44 11.696 21.784 12 22c0 0 8.029-5.56 8-12 0-4.411-3.589-8-8-8zm0 12c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/></svg>
+            <span>Google Business Profile</span>
+          </a>
+          <a href="https://www.facebook.com/people/Spotless-House-Cleaning/61564696117323/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.instagram.com/spotlesshousecleaningaz" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.yelp.com/biz/spotless-house-cleaning-surprise-2" target="_blank" rel="noopener" aria-label="Yelp">
+            <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M14.61 0C12.354.062 7.16 1.534 6.66 2.5c-.142.272-.107.5.196 1.18.265.604 5.667 9.74 5.953 10.067.36.405 1.05.547 1.598.327.546-.224 5.022-3.55 5.39-4.014.395-.5.358-.97-.156-1.93C18.51 5.823 16.06 1.95 15.34.978 14.844.305 14.726-.036 14.61 0zM5.97 8.483c-.367-.04-.583.04-.928.347-.5.41-1.738 4.158-2.04 6.18-.27 1.84-.17 2.276.594 2.6.515.218 5.39.83 7.063.886.607.022.92-.236 1.072-.853.222-.93-.085-1.34-2.62-3.51-3.21-2.74-3.012-2.628-3.34-2.66-.135-.013-.265-.022-.394-.013-.16-.034-.275-.07-.408-.077l-.998-.9zm15.85.54c-.13-.04-.4-.024-.78.04-1.84.318-3.764 1.6-4.5 3.014-.32.62-.32.96-.014 1.41.225.336 5.81 4.075 6.31 4.222.42.124.85.026 1.13-.27.42-.44.948-3.93.916-6.176-.018-1.28-.13-1.66-.55-1.95-.226-.16-.354-.224-.515-.29zM12.81 14.83c-.265-.012-.55.07-.79.245-.49.353-2.795 4.66-2.967 5.554-.08.42.06.85.404 1.115.557.428 4.215 1.84 5.404 2.07.946.184 1.46-.03 1.717-.71.176-.464.182-2.31-.014-4.05-.183-1.62-.34-2.47-.65-3.14-.214-.466-.435-.626-1.087-.81-.57-.18-1.55-.337-2.017-.275z"/></svg>
+            <span>Yelp</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer-nap-block">
+        <h4>Hours</h4>
+        <ul class="footer-hours-list">
+          <li><span class="day">Monday</span><span>8 AM – 6 PM</span></li>
+          <li><span class="day">Tuesday</span><span>8 AM – 6 PM</span></li>
+          <li><span class="day">Wednesday</span><span>8 AM – 6 PM</span></li>
+          <li><span class="day">Thursday</span><span>8 AM – 6 PM</span></li>
+          <li><span class="day">Friday</span><span>8 AM – 6 PM</span></li>
+          <li><span class="day">Saturday</span><span>8 AM – 6 PM</span></li>
+          <li><span class="day">Sunday</span><span>8 AM – 6 PM</span></li>
+        </ul>
+      </div>
+      <div class="footer-nap-block">
+        <h4>Service Area</h4>
+        <p>Family-owned house cleaning across the West Valley, plus Scottsdale, Paradise Valley, Arcadia, Desert Ridge, Cave Creek, and Carefree in the East Valley.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Spotless House Cleaning. All rights reserved.</div>
+      <div>
+        <a href="/privacy">Privacy</a> &nbsp;·&nbsp;
+        <a href="/terms">Terms</a>
+      </div>
+    </div>
+    <div class="footer-credit">
+      Created by <a href="https://baseline-seo.com" target="_blank" rel="noopener">Baseline SEO</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Exit-intent modal (desktop only) -->
+<div class="lp-exit-overlay" id="lp-exit" role="dialog" aria-modal="true" aria-labelledby="lp-exit-title" aria-hidden="true">
+  <div class="lp-exit-modal">
+    <button class="lp-exit-close" type="button" data-exit-close aria-label="Close">&times;</button>
+    <img src="/images/dash-seal.png" alt="" aria-hidden="true">
+    <span class="lp-badge">20% OFF</span>
+    <h2 id="lp-exit-title">Your 20% off is waiting</h2>
+    <p>Code HOMESHOP is already applied on this page. Booking takes about two minutes.</p>
+    <a href="#book" class="btn btn-primary" data-exit-close>Get my price</a>
+    <button class="lp-exit-dismiss" type="button" data-exit-close>Maybe later</button>
+  </div>
+</div>
+
+
+
+<script>
+(function () {
+  var overlay = document.getElementById('lp-exit');
+  if (!overlay) return;
+  var shown = false, lastFocus = null;
+  var isMobile = function () { return window.matchMedia('(max-width: 720px)').matches; };
+  function open() {
+    if (shown || isMobile()) return;
+    shown = true;
+    lastFocus = document.activeElement;
+    overlay.classList.add('is-open');
+    overlay.setAttribute('aria-hidden', 'false');
+    var c = overlay.querySelector('.lp-exit-close');
+    if (c) c.focus();
+  }
+  function close() {
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden', 'true');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.addEventListener('mouseout', function (e) {
+    if (!e.relatedTarget && e.clientY <= 0) open();
+  });
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+  overlay.querySelectorAll('[data-exit-close]').forEach(function (el) {
+    el.addEventListener('click', close);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && overlay.classList.contains('is-open')) close();
+  });
+})();
+</script>
+
+<script src="/js/main.js?v=20260623" defer></script>
+<!-- Start of Tawk.to Script -->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6a6af53231d0d81d4b5d41c6/1juosrjaf';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!-- End of Tawk.to Script -->
+</body>
+</html>
